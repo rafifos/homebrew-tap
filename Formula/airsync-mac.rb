@@ -31,9 +31,9 @@ end
 class AirsyncMac < Formula
   desc "Bring the forbidden macOS continuity to Android"
   homepage "https://sameerasw.com/airsync"
-  url "https://github.com/sameerasw/airsync-mac/archive/refs/tags/v4.2.0.tar.gz"
-  version "4.2.0"
-  sha256 "c798383cebd976a31b79767384f22d673229f5ac6f34832e70b1d8e145f2e141"
+  url "https://github.com/sameerasw/airsync-mac/archive/refs/tags/v4.3.0.tar.gz"
+  version "4.3.0"
+  sha256 "8ad10ba8e5af3f9363d7506101cbd6218da5bd35af41147a95551713de07782c"
   license "MPL-2.0"
 
   head "https://github.com/sameerasw/airsync-mac.git", branch: "main"
